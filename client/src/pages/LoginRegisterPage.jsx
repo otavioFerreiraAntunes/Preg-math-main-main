@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { authApi } from '../services/api';
 import { useAuth } from '../contexts/AuthContext';
@@ -19,7 +19,12 @@ export default function LoginRegisterPage() {
   const [loading, setLoading] = useState(false);
 
   // Controla o tema claro/escuro da página.
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(() => localStorage.getItem('pregmath_theme') === 'dark');
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = darkMode ? 'dark' : 'light';
+    localStorage.setItem('pregmath_theme', darkMode ? 'dark' : 'light');
+  }, [darkMode]);
 
   // Permite navegar entre as páginas da aplicação.
   const navigate = useNavigate();
