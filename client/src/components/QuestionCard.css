@@ -1,7 +1,7 @@
 .question-card {
   background: #fff;
   color: #1e293b; /* Garantir que o texto fique escuro mesmo se o tema global for dark */
-  border-radius: 16px;
+  border-radius: 20px;
   padding: 1.5rem;
   border: 1px solid #e2e8f0;
   margin-bottom: 1rem;
@@ -9,6 +9,7 @@
   min-width: 0; /* Impede que o item do grid cresça além do container */
   overflow-wrap: break-word; /* Quebrar palavras longas */
   box-sizing: border-box;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
