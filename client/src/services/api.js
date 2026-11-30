@@ -8,8 +8,8 @@ const baseURL =
   import.meta.env.VITE_API_URL !== undefined
     ? import.meta.env.VITE_API_URL
     : import.meta.env.PROD
-    ? ''
-    : 'http://localhost:3000';
+      ? ''
+      : 'http://localhost:3000';
 
 // Cria uma instância do Axios com configurações padrão.
 // Assim todas as requisições utilizam a mesma configuração.
