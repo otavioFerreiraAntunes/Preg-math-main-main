@@ -137,23 +137,11 @@
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
 }
 
-.login-field-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 48px;
-  min-width: 48px;
-  height: 48px;
-  background: #e8e8e8;
-  font-size: 1.1rem;
-  color: #555;
-}
-
 .login-field input {
   flex: 1;
   border: none;
   outline: none;
-  padding: 0.8rem 0.75rem;
+  padding: 0.8rem 1rem;
   font-size: 0.95rem;
   background: transparent;
   color: #333;
@@ -257,11 +245,6 @@
 :root[data-theme='dark'] .login-field {
   background: rgba(255, 255, 255, 0.08);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-}
-
-:root[data-theme='dark'] .login-field-icon {
-  background: rgba(255, 255, 255, 0.06);
-  color: #aaa;
 }
 
 :root[data-theme='dark'] .login-field input {

@@ -143,11 +143,6 @@ export default function LoginRegisterPage() {
 
             {/* Campo de e-mail */}
             <div className="login-field">
-
-              <span className="login-field-icon">
-                ✉
-              </span>
-
               <input
                 type="email"
                 name="email"
@@ -162,11 +157,6 @@ export default function LoginRegisterPage() {
 
             {/* Campo de senha */}
             <div className="login-field">
-
-              <span className="login-field-icon">
-                🔑
-              </span>
-
               <input
                 type="password"
                 name="password"

@@ -98,7 +98,7 @@ export default function Topbar() {
             onChange={(e) => setSearchQuery(e.target.value)}
           />
           <button type="submit" className="search-button" aria-label="Buscar">
-            🔍
+            Buscar
           </button>
         </form>
 
@@ -111,7 +111,7 @@ export default function Topbar() {
               onClick={() => setProfileOpen(!profileOpen)}
               aria-label="Abrir menu de perfil"
             >
-              👤 {user.name || user.email}
+              {user.name || user.email}
             </button>
             {/* Menu do perfil */}
             {profileOpen && (
@@ -129,7 +129,7 @@ export default function Topbar() {
         ) : (
           <div className="guest-auth-section">
             <NavLink to="/login" className="topbar-login-btn">
-              🔑 Entrar
+              Entrar
             </NavLink>
           </div>
         )}
