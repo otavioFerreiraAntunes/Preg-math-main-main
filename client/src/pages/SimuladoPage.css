@@ -127,7 +127,7 @@
 }
 
 :root[data-theme='dark'] .qty-btn {
-  background: #a96732;
+  background: #e39d5e;
   color: white;
 }
 
@@ -164,7 +164,7 @@
 }
 
 :root[data-theme='dark'] .custom-checkbox {
-  background: #a96732;
+  background: #e39d5e;
 }
 
 .custom-checkbox input {
