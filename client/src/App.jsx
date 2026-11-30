@@ -1,4 +1,4 @@
-import { Routes, Route, Navigate } from 'react-router-dom';
+import { Routes, Route, Navigate, useMatch } from 'react-router-dom';
 import { useContext } from 'react';
 import { AuthContext, AuthProvider } from './contexts/AuthContext';
 import Topbar from './components/Topbar';
@@ -34,12 +34,14 @@ function AppRoutes() {
 
   // Recupera o usuário atual para controlar exibição de elementos
   const { user } = useContext(AuthContext);
+  const isLoginPage = useMatch('/login') !== null;
+  const showGlobalChrome = user && !isLoginPage;
 
   return (
     <div className="app-container">
 
       {/* Barra de navegação exibida apenas para usuários logados */}
-      {user && <Topbar />}
+      {showGlobalChrome && <Topbar />}
 
       <main className="app-main">
         <Routes>
@@ -112,7 +114,7 @@ function AppRoutes() {
       </main>
 
       {/* Rodapé exibido apenas para usuários autenticados */}
-      {user && (
+      {showGlobalChrome && (
         <footer className="site-footer">
           <p>© 2026 SESI Vinhedo - CE 242. Todos os direitos reservados.</p>
           <p>Desenvolvido por alunos da Instituição SESI Vinhedo-Ce242.</p>
