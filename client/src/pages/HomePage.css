@@ -100,6 +100,14 @@
   color: #1f2937;
   border-left: 10px solid #ff7a00;
   border-bottom: 8px solid #101010;
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-card-link:hover .theme-card,
+.theme-card-link:focus-visible .theme-card {
+  background: #fff7ed;
+  border-bottom-color: #ff7a00;
+  box-shadow: 0 12px 24px rgba(31, 41, 55, 0.14);
 }
 
 .theme-card-top {

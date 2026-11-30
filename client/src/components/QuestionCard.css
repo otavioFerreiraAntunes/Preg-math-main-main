@@ -9,6 +9,12 @@
   min-width: 0; /* Impede que o item do grid cresça além do container */
   overflow-wrap: break-word; /* Quebrar palavras longas */
   box-sizing: border-box;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.question-card:hover {
+  border-color: #fdba74;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
 }
 
 .question-text {
@@ -56,8 +62,9 @@
 }
 
 .alternative-button:hover {
-  border-color: #94a3b8;
-  background: #eff6ff;
+  border-color: #fb923c;
+  background: #fff7ed;
+  box-shadow: 0 3px 10px rgba(251, 146, 60, 0.16);
 }
 
 .alternative-button.selected {

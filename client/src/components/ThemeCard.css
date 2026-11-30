@@ -8,13 +8,15 @@
   gap: 0.75rem;
   text-align: left;
   cursor: pointer;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .theme-card:hover,
 .theme-card:focus {
   transform: translateY(-3px);
   border-color: #ffa000;
+  background: #fffaf5;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.14);
 }
 
 .theme-card-title {

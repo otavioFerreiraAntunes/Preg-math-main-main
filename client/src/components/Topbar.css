@@ -77,6 +77,16 @@
   white-space: nowrap;
 }
 
+.nav-links a,
+.dropdown-trigger {
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.dropdown-trigger:hover {
+  color: #fff4ec;
+}
+
 .nav-links a.active {
   text-decoration: underline;
   text-underline-offset: 0.25rem;
@@ -107,10 +117,14 @@
   text-align: left;
   padding: 0.65rem 0.7rem;
   font-weight: 700;
+  border-radius: 0.4rem;
+  transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
 }
 
 .dropdown-item:hover {
   background: var(--surface);
+  color: var(--orange-dark);
+  padding-left: 0.95rem;
 }
 
 .topbar-right {
@@ -210,6 +224,7 @@
 .profile-button:hover {
   background: rgba(255, 255, 255, 0.3);
   border-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 .profile-menu {
