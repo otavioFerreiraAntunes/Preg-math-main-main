@@ -129,7 +129,7 @@ export default function Topbar() {
         ) : (
           <div className="guest-auth-section">
             <NavLink to="/login" className="topbar-login-btn">
-              Entrar
+              🔑 Entrar
             </NavLink>
           </div>
         )}
