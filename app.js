@@ -1,3 +1,5 @@
+
+
 // ============================================================
 // APP.JS - Arquivo Principal da Aplicação (PostgreSQL)
 // ============================================================
@@ -5,6 +7,7 @@
 // Carregar variáveis de ambiente do arquivo .env o mais cedo possível
 require('dotenv').config();
 
+const fs = require('fs');
 const path = require('path');
 const express = require('express');
 const cors = require('cors');
@@ -37,17 +40,21 @@ app.use('/busca', buscaRoute);
 app.use('/auth', authRoute);
 
 // ============================================================
-// SERVIR FRONTEND EM PRODUÇÃO
+// SERVIR FRONTEND EM PRODUÇÃO (SOMENTE SE O BUILD EXISTIR)
 // ============================================================
 
-if (process.env.NODE_ENV === 'production') {
-  app.use(express.static(path.join(__dirname, 'client', 'dist')));
+const clientDistPath = path.join(__dirname, 'client', 'dist');
+const clientIndexPath = path.join(clientDistPath, 'index.html');
+const hasClientBuild = process.env.NODE_ENV === 'production' && fs.existsSync(clientIndexPath);
+
+if (hasClientBuild) {
+  app.use(express.static(clientDistPath));
 
   app.use((req, res) => {
     if (req.path.startsWith('/auth') || req.path.startsWith('/busca')) {
       return res.status(404).json({ message: 'Rota não encontrada' });
     }
-    res.sendFile(path.join(__dirname, 'client', 'dist', 'index.html'));
+    res.sendFile(clientIndexPath);
   });
 } else {
   app.get('/', (req, res) => {
@@ -56,6 +63,10 @@ if (process.env.NODE_ENV === 'production') {
       versao: '1.0',
       banco: 'PostgreSQL'
     });
+  });
+
+  app.use((req, res) => {
+    res.status(404).json({ message: 'Rota não encontrada' });
   });
 }
 
