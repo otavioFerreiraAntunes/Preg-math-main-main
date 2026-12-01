@@ -1,15 +1,9 @@
 import axios from 'axios';
 
 // Define a URL base da API.
-// Em produção na Vercel (onde frontend e backend rodam no mesmo domínio),
-// uma string vazia '' faz as requisições irem para rotas relativas (/auth, /busca).
-// Em desenvolvimento local, usa o localhost:3000 se VITE_API_URL não estiver definida.
+// Usa VITE_API_URL se estiver definida; caso contrário, usa a API publicada no Render.
 const baseURL =
-  import.meta.env.VITE_API_URL !== undefined
-    ? import.meta.env.VITE_API_URL
-    : import.meta.env.PROD
-      ? ''
-      : 'http://localhost:3000';
+  import.meta.env.VITE_API_URL || 'https://preg-math-main-main.onrender.com';
 
 // Cria uma instância do Axios com configurações padrão.
 // Assim todas as requisições utilizam a mesma configuração.

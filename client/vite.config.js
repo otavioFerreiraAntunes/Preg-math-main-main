@@ -6,14 +6,14 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    // Proxy redireciona chamadas de API para o backend local em dev
+    // Proxy redireciona chamadas de API para o backend em dev
     proxy: {
       '/auth': {
-        target: 'http://localhost:3000',
+        target: 'https://preg-math-main-main.onrender.com',
         changeOrigin: true,
       },
       '/busca': {
-        target: 'http://localhost:3000',
+        target: 'https://preg-math-main-main.onrender.com',
         changeOrigin: true,
       },
     },
