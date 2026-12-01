@@ -12,6 +12,12 @@
   z-index: 50;
 }
 
+.topbar-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
 .brand-group {
   display: flex;
   align-items: flex-end;
@@ -40,6 +46,7 @@
   padding: 1px;
   cursor: pointer;
   margin-bottom: 0.15rem;
+  flex-shrink: 0;
 }
 
 .theme-toggle span {
@@ -55,6 +62,30 @@
   transform: translateX(16px);
 }
 
+.mobile-menu-toggle {
+  display: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 0.5rem;
+  width: 42px;
+  height: 42px;
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.topbar-collapse {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex: 1;
+  gap: 1rem;
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -62,6 +93,7 @@
   gap: clamp(0.6rem, 2vw, 1.3rem);
   flex-wrap: wrap;
   font-weight: 800;
+  margin: 0 auto;
 }
 
 .nav-links a,
@@ -105,6 +137,8 @@
   border: 1px solid var(--line);
   box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
   padding: 0.35rem;
+  border-radius: 0.5rem;
+  z-index: 60;
 }
 
 .dropdown-item {
@@ -130,7 +164,7 @@
 .topbar-right {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.85rem;
 }
 
 .guest-auth-section {
@@ -189,7 +223,7 @@
 }
 
 .search-input::placeholder {
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .search-button {
@@ -197,8 +231,8 @@
   border: none;
   color: #ffffff;
   cursor: pointer;
-  padding: 0.2rem;
-  font-size: 1.1rem;
+  padding: 0.2rem 0.45rem;
+  font-size: 0.85rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -218,6 +252,9 @@
   font-size: 0.85rem;
   font-weight: 700;
   white-space: nowrap;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: all 0.2s ease;
 }
 
@@ -250,6 +287,7 @@
   margin: 0.25rem 0;
   color: var(--text);
   font-size: 0.9rem;
+  word-break: break-word;
 }
 
 .profile-info p:first-child {
@@ -274,14 +312,112 @@
   transform: translateY(-1px);
 }
 
-@media (max-width: 760px) {
+@media (max-width: 960px) {
   .topbar {
-    align-items: center;
+    min-height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.75rem 1rem;
+    gap: 0;
+  }
+
+  .topbar-main-row {
+    width: 100%;
+  }
+
+  .brand-mark {
+    font-size: 1.55rem;
+  }
+
+  .brand-mark strong {
+    padding-left: 2rem;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .topbar-collapse {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+    padding-top: 0.9rem;
+    margin-top: 0.75rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.28);
+  }
+
+  .topbar-collapse.is-open {
+    display: flex;
   }
 
   .nav-links {
-    order: 3;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.35rem;
+    margin: 0;
+  }
+
+  .nav-links a,
+  .dropdown-trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
-    justify-content: flex-start;
+    padding: 0.65rem 0.75rem;
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.12);
+    font-size: 0.92rem;
+  }
+
+  .dropdown {
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    width: 100%;
+    margin-top: 0.35rem;
+    box-shadow: none;
+  }
+
+  .topbar-right {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .search-form {
+    width: 100%;
+    margin-bottom: 0;
+    padding: 0.25rem 0.6rem;
+  }
+
+  .search-input {
+    width: 100%;
+    flex: 1;
+    padding: 0.35rem 0.4rem;
+  }
+
+  .profile-section,
+  .guest-auth-section {
+    width: 100%;
+  }
+
+  .profile-button,
+  .topbar-login-btn {
+    width: 100%;
+    max-width: none;
+    justify-content: center;
+    text-align: center;
+    padding: 0.6rem 1rem;
+  }
+
+  .profile-menu {
+    position: static;
+    width: 100%;
+    margin-top: 0.45rem;
   }
 }

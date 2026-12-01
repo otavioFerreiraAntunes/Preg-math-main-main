@@ -60,6 +60,8 @@
   cursor: pointer;
   transition: all 0.2s ease;
   color: #0f172a;
+  overflow-x: auto;
+  word-break: break-word;
 }
 
 .alternative-button:hover {
@@ -181,4 +183,46 @@
 
 .image-modal-close:hover {
   background: #dc2626;
+}
+
+@media (max-width: 640px) {
+  .question-card {
+    padding: 1.05rem;
+    border-radius: 16px;
+  }
+
+  .question-header {
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .question-header strong {
+    font-size: 0.92rem;
+  }
+
+  .question-text {
+    font-size: 0.95rem;
+  }
+
+  .alternative-button {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.92rem;
+  }
+
+  .comment-box {
+    padding: 0.85rem;
+    font-size: 0.92rem;
+  }
+
+  .image-modal-overlay {
+    padding: 1rem;
+  }
+
+  .image-modal-close {
+    top: -10px;
+    right: -10px;
+    width: 32px;
+    height: 32px;
+    font-size: 1.25rem;
+  }
 }

@@ -100,3 +100,36 @@
   font-size: 1.2rem;
   font-weight: 600;
 }
+
+@media (max-width: 640px) {
+  .busca-page {
+    padding: 1rem;
+    gap: 1.25rem;
+  }
+
+  .busca-header {
+    padding: 1.25rem 1rem;
+  }
+
+  .busca-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .busca-header p {
+    font-size: 1rem;
+  }
+
+  .pagination-controls {
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .pagination-controls button {
+    padding: 0.55rem 1rem;
+    font-size: 0.95rem;
+  }
+
+  .pagination-controls span {
+    font-size: 1rem;
+  }
+}

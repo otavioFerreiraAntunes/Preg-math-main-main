@@ -6,6 +6,9 @@
   grid-column: 1 / -1; /* Make it span full width of the grid */
   color: #334155;
   line-height: 1.8;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .theme-guide-content h2 {
@@ -70,4 +73,38 @@
 .guide-table th {
   background-color: #f8fafc;
   font-weight: bold;
+}
+
+@media (max-width: 640px) {
+  .theme-guide-content {
+    padding: 1.25rem;
+    border-radius: 16px;
+    line-height: 1.65;
+    font-size: 0.95rem;
+  }
+
+  .theme-guide-content h2 {
+    font-size: 1.35rem;
+    margin-top: 1.5rem;
+  }
+
+  .theme-guide-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .theme-guide-content ul {
+    padding-left: 1.15rem;
+  }
+
+  .math-display {
+    justify-content: flex-start;
+    padding: 0.75rem;
+    margin: 1rem 0;
+  }
+
+  .guide-table th,
+  .guide-table td {
+    padding: 0.55rem 0.65rem;
+    font-size: 0.85rem;
+  }
 }

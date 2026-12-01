@@ -266,8 +266,23 @@
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 640px) {
+  .login-topbar {
+    padding: 0.85rem 1rem 1rem;
+  }
+
+  .login-brand-group {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .login-content {
+    padding: 1.25rem 1rem;
+  }
+
   .login-card {
     padding: 1.75rem 1.25rem 1.5rem;
+    border-radius: 1.25rem;
   }
 
   .login-card h1 {
@@ -275,11 +290,11 @@
   }
 
   .login-field input {
-    padding: 0.7rem 0.6rem;
+    padding: 0.75rem 0.85rem;
   }
 
   .login-submit-btn,
   .login-guest-btn {
-    padding: 0.7rem;
+    padding: 0.75rem;
   }
 }

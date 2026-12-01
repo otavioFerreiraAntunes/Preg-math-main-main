@@ -142,7 +142,6 @@
 }
 
 @media (max-width: 900px) {
-
   .hero-section,
   .cards-section {
     grid-template-columns: 1fr;
@@ -150,5 +149,51 @@
 
   .hero-section {
     min-height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-page {
+    gap: 1.25rem;
+  }
+
+  .hero-section {
+    padding: 0.85rem;
+  }
+
+  .hero-copy {
+    padding: 1.25rem;
+    border-radius: 18px;
+  }
+
+  .hero-copy p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .sloth-image {
+    max-width: 260px;
+  }
+
+  .cards-section {
+    padding: 0.85rem 1rem 1.5rem;
+    gap: 1rem;
+  }
+
+  .theme-card {
+    min-height: auto;
+    padding: 1.25rem;
+    border-radius: 16px;
+    gap: 0.65rem;
+  }
+
+  .theme-card h2,
+  .theme-card-title {
+    font-size: 1.15rem;
+    margin: 0;
+  }
+
+  .theme-card p {
+    font-size: 0.92rem;
   }
 }
