@@ -26,8 +26,9 @@
     ],
     "extra": {
       "eas": {
-        "projectId": "6c8f155b-8520-49dc-ba69-530e0d58b22c"
+        "projectId": "2d6075c4-7cb8-47ce-aa17-3ccf2b5feeb4"
       }
-    }
+    },
+    "owner": "otavioferreira"
   }
 }
