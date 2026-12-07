@@ -15,7 +15,7 @@
 }
 
 .simulado-box-header {
-  background: #ff7a00;
+  background: var(--orange);
   padding: 2rem;
   text-align: center;
 }
@@ -59,7 +59,7 @@
 .custom-input {
   width: 100%;
   padding: 0.8rem 1.2rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.1rem;
   font-weight: 600;
@@ -76,7 +76,7 @@
 :root[data-theme='dark'] .custom-input {
   background: #4a5c6a;
   color: white;
-  border-color: #ff7a00;
+  border-color: var(--orange);
   box-shadow: 0 4px 0px #cf6300;
 }
 
@@ -93,7 +93,7 @@
 
 .qty-ex {
   padding: 0.8rem 1.2rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.2rem;
   font-weight: 700;
@@ -110,7 +110,7 @@
 
 .qty-btn {
   padding: 0.8rem 1.4rem;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 999px;
   font-size: 1.2rem;
   font-weight: 700;
@@ -132,7 +132,7 @@
 }
 
 .qty-btn.selected {
-  background: #ff7a00;
+  background: var(--orange);
   color: white;
 }
 
@@ -154,7 +154,7 @@
 .custom-checkbox {
   width: 24px;
   height: 24px;
-  border: 3px solid #ff7a00;
+  border: 3px solid var(--orange);
   border-radius: 4px;
   background: #e39d5e;
   display: flex;
@@ -205,7 +205,7 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: #ff7a00;
+  background: var(--orange);
   color: #000;
   border: 2px solid #a34e00;
   padding: 0.8rem 2rem;
