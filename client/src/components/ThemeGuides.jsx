@@ -1,17 +1,22 @@
 import { useEffect } from 'react';
 
+// Atualiza as fórmulas matemáticas exibidas pelos guias.
 function useMathJax() {
   useEffect(() => {
+    // Obtém a biblioteca carregada no arquivo HTML principal.
     const mathJax = window.MathJax;
     if (mathJax?.typesetPromise) {
+      // Renderiza as expressões matemáticas depois que o conteúdo é exibido.
       mathJax.typesetPromise().catch((error) => console.error('MathJax error:', error));
     }
   });
 }
 
+// Guia com explicações e exemplos sobre frações.
 export function FracaoGuide() {
   useMathJax();
   return (
+    // Reúne o conteúdo educativo sobre frações.
     <div className="theme-guide-content">
       <h2>O que é?</h2>
       <p>
@@ -83,9 +88,11 @@ export function FracaoGuide() {
   );
 }
 
+// Guia com conceitos e cálculos de porcentagem.
 export function PorcentagemGuide() {
   useMathJax();
   return (
+    // Reúne os exemplos de cálculo percentual.
     <div className="theme-guide-content">
       <h2>O que é Porcentagem?</h2>
       <p>{'A porcentagem (ou percentagem) é uma razão matemática cujo denominador é igual a 100. Representa a comparação de uma parte em relação a um total de 100 partes. É indicada pelo símbolo $\\%$.'}</p>
@@ -150,9 +157,11 @@ export function PorcentagemGuide() {
   );
 }
 
+// Guia com exemplos de regra de três simples e composta.
 export function RegraDe3Guide() {
   useMathJax();
   return (
+    // Reúne exemplos de proporcionalidade e regra de três.
     <div className="theme-guide-content">
       <h2>O que é Regra de Três?</h2>
       <p>A regra de três é uma ferramenta matemática utilizada para resolver problemas práticos que envolvem a relação de proporcionalidade entre duas ou mais grandezas.</p>
@@ -203,9 +212,11 @@ export function RegraDe3Guide() {
   );
 }
 
+// Guia com os conceitos de razão e proporção.
 export function RazaoProporcaoGuide() {
   useMathJax();
   return (
+    // Reúne explicações e fórmulas de razão e proporção.
     <div className="theme-guide-content">
       <h2>Razão</h2>
       <p>{'A razão estabelece uma comparação por divisão entre duas grandezas. Sendo $A$ e $B$ dois números, com $B \\neq 0$, a razão entre $A$ e $B$ é escrita como:'}</p>
