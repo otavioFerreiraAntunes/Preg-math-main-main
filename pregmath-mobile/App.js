@@ -9,6 +9,10 @@ export default function App() {
       <WebView
         source={{ uri: 'https://preg-math-main-main.onrender.com' }}
         style={{ flex: 1 }}
+        scalesPageToFit={false}
+        setBuiltInZoomControls={false}
+        setDisplayZoomControls={false}
+        allowsBackForwardNavigationGestures
       />
     </SafeAreaView>
   );
