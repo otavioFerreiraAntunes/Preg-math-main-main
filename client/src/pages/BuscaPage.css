@@ -8,7 +8,7 @@
 }
 
 .busca-header {
-  background: #ff7a00;
+  background: var(--orange);
   padding: 2rem;
   border-radius: 12px;
   width: 100%;
@@ -67,7 +67,7 @@
 }
 
 .pagination-controls button {
-  background: #ff7a00;
+  background: var(--orange);
   color: white;
   border: none;
   padding: 0.6rem 1.5rem;
