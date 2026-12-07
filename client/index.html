@@ -2,10 +2,12 @@
 <html lang="pt-BR">
 
 <head>
+  <!-- Define a codificação e a adaptação para telas menores. -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PregMath</title>
   <script>
+    // Configura a exibição das fórmulas matemáticas com MathJax.
     window.MathJax = {
       tex: {
         inlineMath: [['$', '$'], ['\\(', '\\)']],
@@ -16,14 +18,15 @@
       }
     };
   </script>
+  <!-- Carrega a biblioteca responsável por renderizar as fórmulas. -->
   <script async id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 
 <body>
+  <!-- Elemento onde a aplicação React será renderizada. -->
   <div id="root"></div>
+  <!-- Arquivo principal da aplicação. -->
   <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>
-
-<!--igjrzosjgr-->
