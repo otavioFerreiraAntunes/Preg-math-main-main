@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "189ac460-facb-4845-a606-b0643ad6e529"
+      }
+    },
+    "android": {
+      "package": "com.otavioferreira.backendpregmath"
+    }
+  }
+}
